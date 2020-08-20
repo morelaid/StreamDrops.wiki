@@ -24,6 +24,7 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | sd.admin.twitch.show  | /sd twitch <player>  | Returns the connected Twitch account of another Minecraft player  | OP  |
 | sd.admin.twitch.set  | /sd twitch <player> <new twitch channel>  | Set the link between a Minecraft player and a Twitch account  | OP  |
 | sd.admin.currenttimer  | /drops <time(r)> | Shows the remaining time until the next automatic drop  | OP  |
+| sd.admin.showviewers  | /sd viewers <twitch channel>  | Shows a list of all viewers, they can get the next drop  |  OP |
 | sd.user.twitch  | /twitch [twich channel]  | This allows the player to view and change his own link to his Twitch Channel  | ALL  |
 | sd.user.drops  | /drops  | Shows the explanation what a StreamingDrop / Drop is  | ALL  |
 | sd.user.drops.info  | /drops info  | Shows how many drops the player has already received |  ALL |
