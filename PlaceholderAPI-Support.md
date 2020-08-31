@@ -11,7 +11,6 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %streamingdrops_dropsamount%  | Shows how many different drops this player has already received from all supported streamers.  |
 | %streamingdrops_topdropsprefix%  | Shows a prefix for the player with the most received drops. The prefix label can be changed in the settings.yml file.  |
 | %streamingdrops_streamerlivetag%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered.  |
-| %streamingdrops_globallivetag%  | **All players** on the server will be considered, even those not listed as streamers for drops. This is also updated **every 5 minutes**.  |
 | %streamingdrops_generaldropsamount%  |  Shows the number of possible drops in the "GeneralDrops" list |
 | %streamingdrops_senddrops%  | Shows the number of all drops already distributed to players (total)  |
 
