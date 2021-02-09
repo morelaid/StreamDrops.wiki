@@ -3,3 +3,4 @@
 [Spigot](https://github.com/morelaid/StreamDrops/wiki/Support#spigot)  
 ## [Setup](https://github.com/morelaid/StreamDrops/wiki/Setup)  
 [Settings](https://github.com/morelaid/StreamDrops/wiki/Setup#overview-of-the-settings)
+[Permissions / Commands](https://github.com/morelaid/StreamDrops/wiki/Permission-&-Commands#permission--commands)
