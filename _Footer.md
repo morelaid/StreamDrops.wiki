@@ -1,4 +1,4 @@
-![StreamingDrops](https://cdn.discordapp.com/attachments/691311505655988244/697133210357858386/Logo_spigot.png)
+![StreamingDrops](https://cdn.discordapp.com/attachments/691311505655988244/793504398423752704/Webp.net-resizeimage_1.png)
 
 [StreamingDrops](https://www.spigotmc.org/resources/76996/)
 
