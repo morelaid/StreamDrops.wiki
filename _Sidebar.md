@@ -1,4 +1,4 @@
-## [Support](https://github.com/morelaid/StreamDrops/wiki/Support)  
+## [Support](https://github.com/morelaid/StreamDrops/wiki)  
 [Discord](https://github.com/morelaid/StreamDrops/wiki/Support#discord)  
 [Spigot](https://github.com/morelaid/StreamDrops/wiki/Support#spigot)  
 ## [Setup](https://github.com/morelaid/StreamDrops/wiki/Setup)  
