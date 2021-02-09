@@ -8,4 +8,5 @@
 [PlaceholderAPI](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi)  
 [Language](https://github.com/morelaid/StreamDrops/wiki/Language#information)
 ## Information  
-[Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)
+[Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
+[FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)
