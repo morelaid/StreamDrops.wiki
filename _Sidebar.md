@@ -9,5 +9,5 @@
 [Languages](https://github.com/morelaid/StreamDrops/wiki/Language#information)
 ## Information  
 [Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
-[FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)
+[FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)  
 [Stats by bStats](https://bstats.org/plugin/bukkit/StreamingDrops/6648)
