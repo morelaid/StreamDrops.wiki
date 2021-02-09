@@ -1,4 +1,4 @@
-# OfflineDrops
+# Offline Drops
 The file "OfflineDrops.yml" is filled automatically by the plugin and does not need to be modified by a user or administrator. This file stores the drops that a player would have received if they had been on the Minecraft server.
 Drops that are given offline do not disappear, but are stored in this file.
 
