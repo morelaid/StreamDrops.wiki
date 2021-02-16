@@ -30,4 +30,5 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | sd.user.drops  | /drops  | Shows the explanation what a StreamingDrop / Drop is  | ALL  |
 | sd.user.drops.info  | /drops info  | Shows how many drops the player has already received |  ALL |
 | sd.user.online  | /online  | Shows on which streamers drops can currently be collected  |  ALL |
+| sd.user.checkupdate  | /sd update  | Checks if there is a new update for StreamingDrops and if so, a download link is displayed  |  OP |
 
