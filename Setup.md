@@ -2,6 +2,8 @@
 
 1. Download the latest version [here](https://www.spigotmc.org/resources/76996/)
 2. Put the .jar file in your plugins folder
+   1. **Optional**: Download PlaceholderAPI
+   2. **Optional**: Drag and drop the placeholderapi jar file into the "plugins" folder ([List of Placeholders](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi))
 3. Start your server. Starting the server will create all StreamingDrops configuration files. All configuration files can be found in the folder "StreamingDrops" in your plugins folder.
 4. Now you can start setting up StreamingDrops for your server. For this you can take a closer look at the following information
 
