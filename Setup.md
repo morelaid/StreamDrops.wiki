@@ -1,4 +1,4 @@
-# How to set up StreamingDrops?
+# How to install StreamingDrops?
 
 1. Download the latest version [here](https://www.spigotmc.org/resources/76996/)
 2. Put the .jar file in your plugins folder
@@ -7,6 +7,27 @@
 3. Start your server. Starting the server will create all StreamingDrops configuration files. All configuration files can be found in the folder "StreamingDrops" in your plugins folder.
 4. Now you can start setting up StreamingDrops for your server. For this you can take a closer look at the following information
 
+
+***
+
+
+# How to set up StreamingDrops?
+
+To be able to set up StreamingDrops correctly, the following points are important:
+
+1. In the "settings.yml" file, the stream name must be entered under the "AllowedStreamer" option. The Twitch channel name must be used here. This can also be done in-game / in the console by using the command "/sd streamer add <Twitch channel>".
+I recommend doing this via the command if you don't want to add the streamer specific part by yourself in the lower section of the configuration. 
+
+2. After the streamers have been set up, the worlds in which drops are allowed must be set. For this, the option "AllowdWorlds" in the file "Settings.yml".
+
+3. Set up your drops. The setup for your drops is not necessary for the first test, because there are already 3 example drops in the default configuration. If you want to customize these drops, the commands are listed under "GeneralDrops" in the "settings.yml" file. Here all commands can be added, which can be entered in such a way in the Console. Thus, other plugins are also supported. After finishing the configuration please use the command "/sd reload".
+If the value "Interval" was adjusted, the command "/sd reload force" is important. Alternatively, the server can be restarted.
+
+4. Now the streamer / player goes to the Minecraft server. If the name of Twitch Channel is not one-to-one the same as in Minecraft, the command "/twitch <twitch channel>“ must be entered once. This links the Minecraft account with the Twitch account.
+
+The streamer now goes live on Twitch. The Minecraft players log in to Twitch and watch the stream. Every X minutes (X = the "Interval" value in Settings.yml" in minutes) a random drop is distributed to the viewers. If you want to test a drop and not wait for the automatic Interval, the streamer can execute the command "/drops test". This will send a random drop to a viewer of the streamer. The interval will continue to run normally.
+
+Please note that a new viewer is not recognized immediately (takes 2-6 minutes).
 
 ***
 
