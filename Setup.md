@@ -15,7 +15,7 @@
 
 To be able to set up StreamingDrops correctly, the following points are important:
 
-1. In the "settings.yml" file, the stream name must be entered under the "AllowedStreamer" option. The Twitch channel name must be used here. This can also be done in-game / in the console by using the command "/sd streamer add <Twitch channel>".
+1. In the "settings.yml" file, the stream name must be entered under the "AllowedStreamer" option. The Twitch channel name must be used here. This can also be done in-game / in the console by using the command "/sd streamer add [Twitch channel]".
 I recommend doing this via the command if you don't want to add the streamer specific part by yourself in the lower section of the configuration. 
 
 2. After the streamers have been set up, the worlds in which drops are allowed must be set. For this, the option "AllowdWorlds" in the file "Settings.yml".
