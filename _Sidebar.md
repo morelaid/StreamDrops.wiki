@@ -7,6 +7,7 @@
 [Permissions / Commands](https://github.com/morelaid/StreamDrops/wiki/Permission-&-Commands#permission--commands)  
 [PlaceholderAPI](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi)  
 [Languages](https://github.com/morelaid/StreamDrops/wiki/Language#information)
+[Markdown](https://github.com/morelaid/StreamDrops/wiki/Markdown)
 ## Information  
 [Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
 [FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)  
