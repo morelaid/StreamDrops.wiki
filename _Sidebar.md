@@ -7,7 +7,8 @@
 [Permissions / Commands](https://github.com/morelaid/StreamDrops/wiki/Permission-&-Commands#permission--commands)  
 [PlaceholderAPI](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi)  
 [Languages](https://github.com/morelaid/StreamDrops/wiki/Language#information)  
-[Markdown](https://github.com/morelaid/StreamDrops/wiki/Markdown)
+[Markdown](https://github.com/morelaid/StreamDrops/wiki/Markdown)  
+[Discord Integration](https://github.com/morelaid/StreamDrops/wiki/Discord-Intregration/_edit#functional-overview-of-the-discord-integration)
 ## Information  
 [Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
 [FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)  
