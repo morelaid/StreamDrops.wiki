@@ -50,7 +50,9 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 > There seem to be problems with the compatibility between StreamingDrops and some mods or the server software. So I can't promise an official availability, but this is currently being checked to be able to support mod servers in the future.
   
   
-*** Can I use StreamingDrops on a bungeecord network?
+***
+
+### Can I use StreamingDrops on a bungeecord network?
 > There is currently no extra version for Bungeecord, but StreamingDrops has several features built in to accommodate the use of StreamingDrops on a Bungeecord network.
 One of these functions is the option "GlobalStreamerTag" in the file "settings.yml".
   
