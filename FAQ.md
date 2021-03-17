@@ -42,8 +42,8 @@ In a FAQ, the frequently asked questions are included and provided with a short 
   
 ### Can I customize the Discord Bot name or avatar image?
 > A change of the Discord Bot name is currently not planned. But this could change in future versions.
-
-There will be no change of the profile picture (avatar).
+>  
+> There will be no change of the profile picture (avatar).
 
   
   
