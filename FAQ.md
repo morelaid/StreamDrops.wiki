@@ -33,4 +33,26 @@ In a FAQ, the frequently asked questions are included and provided with a short 
   
 ***
   
+  
+### Can the global streamer live tag be customized?
+> At the current state, the global streamer tag ("#StreamingDrops") is a fixed tag and thus cannot be customized. However, this is only necessary if the streamer does not play on the server and still wants to distribute drops to his viewers.
+  
+  
+***
+  
+### Can I customize the Discord Bot name or avatar image?
+> A change of the Discord Bot name is currently not planned. But this could change in future versions. A change of the profile picture (avatar picture) is not planned.
+  
+  
+*** 
 
+### Can I use StreamingDrops with a modpack?
+> There seem to be problems with the compatibility between StreamingDrops and some mods or the server software. So I can't promise an official availability, but this is currently being checked to be able to support mod servers in the future.
+  
+  
+*** Can I use StreamingDrops on a bungeecord network?
+> There is currently no extra version for Bungeecord, but StreamingDrops has several features built in to accommodate the use of StreamingDrops on a Bungeecord network.
+One of these functions is the option "GlobalStreamerTag" in the file "settings.yml".
+  
+  
+***
