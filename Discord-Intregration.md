@@ -13,7 +13,7 @@ This plugin does not replace bots that enable general live notifications, but on
 2. Go to the **settings** of the Discord channel
 3. Click on Integrations and select the option "**WebHooks**"
 4. Click on the "**New Webhook**" button
-5. Click on "**Copy WebHook URL**" and paste this value into your Settings.yml under "Webhook_URL
+5. Click on "**Copy WebHook URL**" and paste this value into your Settings.yml under "**Webhook_URL**"
 6. Set the value "**SendLiveMessage**" to "**true**" in "settings.yml"
 7. Use "**/sd reload**" or restart your server
 
