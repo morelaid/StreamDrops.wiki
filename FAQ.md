@@ -61,3 +61,27 @@ One of these functions is the option "GlobalStreamerTag" in the file "settings.y
   
   
 ***
+  
+  
+### Is it possible to donate something to you?
+> I would like to take this opportunity to thank everyone who asks me for a way to support / donate, because you like my plugins, my support or just the idea so much.
+> 
+> I would like to say at this point that I am very grateful for this question, because it is simply not self-evident and shows conviction.  Comments like "Your plugins could also be premium plugins" or "I would even pay for the plugin", as well as "I like your work and I want to support it".  These and similar messages, whether public or private, not only give me pleasure but also honor me.
+> 
+> I am aware that 99.9% of developers with such messages would have answered with a link to PayPal or similar sites / services.  This is not the case with me.  My answer is generally always the same - "Thank you very much, but you are welcome to keep your money, because I am currently not accepting donations".
+> 
+> There are people from the community who have been waiting for a donation opportunity for over 2 years, as well as people who have recently joined.
+> 
+> If I change my mind at some point, I will let you know, but until then you are welcome to use the review function and give your honest opinion.  Not only I have something to gain from this, but also others who consider using one of my plugins on their servers.
+> 
+> Furthermore, sharing ideas and wishes about new or changed functions is always very helpful, because the whole community benefits from it.
+> 
+> In this sense, thanks again to all who were and are willing to leave me a donation years ago, as well as to all current people.
+> 
+> Here is a message from 3 years ago, which is still current:
+![Donation](https://cdn.discordapp.com/attachments/675712392625127445/709052800272695317/donation.png)
+  
+  
+***
+  
+  
