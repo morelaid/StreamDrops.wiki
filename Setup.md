@@ -8,6 +8,16 @@
 4. Now you can start setting up StreamingDrops for your server. For this you can take a closer look at the following information
 
 
+
+## Important for Forge Server (Modded Server) [Magma, Mohist & more]:
+1. Open "**settings.yml**"
+2. Set "**UseSimpleConnection**" to "**true**"
+3. Save your file and **restart** your server
+  
+_Hint:_
+`When using Matrix Anti-Cheat, StreamingDrops may not work cleanly with the "UseSimpleConnection=true" setup. Thus, using Forge Server + Matrix Anti-Cheat may not be possible.`
+  
+  
 ***
 
 
