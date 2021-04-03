@@ -79,6 +79,7 @@ One of these functions is the option "GlobalStreamerTag" in the file "settings.y
 > In this sense, thanks again to all who were and are willing to leave me a donation years ago, as well as to all current people.
 > 
 > Here is a message from 3 years ago, which is still current:
+  
 ![Donation](https://cdn.discordapp.com/attachments/675712392625127445/709052800272695317/donation.png)
   
   
