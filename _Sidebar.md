@@ -3,6 +3,7 @@
 [Spigot](https://github.com/morelaid/StreamDrops/wiki/#spigot)  
 ## Setup  
 [Install](https://github.com/morelaid/StreamDrops/wiki/Setup)  
+  [Forge Server / Modded Server](https://github.com/morelaid/StreamDrops/wiki/Setup#important-for-forge-server-modded-server-magma-mohist--more)  
 [Settings](https://github.com/morelaid/StreamDrops/wiki/Setup#overview-of-the-settings)  
 [Permissions / Commands](https://github.com/morelaid/StreamDrops/wiki/Permission-&-Commands#permission--commands)  
 [PlaceholderAPI](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi)  
