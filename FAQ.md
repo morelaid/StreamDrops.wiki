@@ -21,7 +21,7 @@ In a FAQ, the frequently asked questions are included and provided with a short 
   
 ### Are other platforms supported besides Twitch?
 > **Currently, only Twitch can be supported as a platform. Among other things, this has technical reasons, because Twitch is currently the only platform that allows full access to the current viewers. Unfortunately, other platforms do not yet allow this in their API or only show selected viewers. This would have the consequence that a drop on other platforms can no longer be distributed fairly, since it cannot be ensured that all viewers are recognized by the plugin.**
-
+>  
 > **Currently recognized platforms:**
 > - **YouTube (Gaming) - No complete viewer list**
 > - **Mixer - No longer available as plafform**
