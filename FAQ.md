@@ -27,7 +27,7 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 > - **Mixer - No longer available as plafform**
 > - **Trovo - No complete API available**
 > - **DLive - Not a complete viewer list**
->
+>  
 > _Status from Q1/2021_
   
   
