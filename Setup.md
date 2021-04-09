@@ -35,7 +35,7 @@ If the value "Interval" was adjusted, the command "/sd reload force" is importan
 
 4. Now the streamer / player goes to the Minecraft server. If the name of Twitch Channel is not one-to-one the same as in Minecraft, the command "/twitch [twitch channel]“ must be entered once (Example: „/twitch MorelaidOnAir). This links the Minecraft account with the Twitch account.
 
-5. The streamer now goes live on Twitch. The Minecraft players log in to Twitch and watch the stream. Every X minutes (X = the "Interval" value in Settings.yml" in minutes) a random drop is distributed to the viewers. If you want to test a drop and not wait for the automatic Interval, the streamer can execute the command "/drops test". This will send a random drop to a viewer of the streamer. The interval will continue to run normally.
+5. The streamer now goes live on Twitch and join the minecraft server. The Minecraft players log in to Twitch and watch the stream. Every X minutes (X = the "Interval" value in Settings.yml" in minutes) a random drop is distributed to the viewers. If you want to test a drop and not wait for the automatic Interval, the streamer can execute the command "/drops test". This will send a random drop to a viewer of the streamer. The interval will continue to run normally.
 
 Please note that a new viewer is not recognized immediately (takes 2-6 minutes).
 
