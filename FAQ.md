@@ -50,7 +50,10 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 *** 
 
 ### Can I use StreamingDrops with a modpack?
-> There seem to be problems with the compatibility between StreamingDrops and some mods or the server software. So I can't promise an official availability, but this is currently being checked to be able to support mod servers in the future.
+> Yes, StreamingDrops can be installed on a modded server (forge server with plugins). In order for the server to start and not crash on certain actions, the following setting is important:
+> 
+> In "settings.yml" set the option "UseSimpleConnection" to "true". This will fix the typical problems on a Forge server.
+If necessary, this setting can cause problems with "Matrix Anti-Cheat".
   
   
 ***
