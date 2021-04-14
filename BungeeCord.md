@@ -9,7 +9,7 @@ Nevertheless StreamingDrops can be used on BungeeCord networks. Which possibilit
   
 ### What is the global streamer tag (GlobalStreamerTag)?  
 The GlobalStreamerTag is designed so that the streamer does not have to be on the server to distribute drops to their viewers. In the default settings of StreamingDrops, a streamer can only distribute drops if they are on the Minecraft server and live at the same time.
-Unfortunately, this is not the case with a BungeeCord network, which is made up of several small servers. Thus, the GlobalStreamerTag was developed to be able to give drops as a streamer, even if he is not currently on the server, but is live.
+Unfortunately, this is not the case with a BungeeCord network, which is made up of several small servers. Thus, the GlobalStreamerTag was developed to be able to give drops as a streamer, even if the streamer is not currently on the server, but is live.
     
   
 ***
