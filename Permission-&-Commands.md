@@ -17,7 +17,7 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | sd.admin.help  | /sd help  | Shows the help menu to see all commands with a short explanation  | OP  |
 | sd.admin.report  | /sd report  | Create a ".zip-file" with all important file for the support in your "StreamingDrops" folder  | OP  |
 | sd.admin.info  | /sd info  | Shows some information and stats of the plugin  |  OP |
-| sd.admin.give  | /drops give  | Manually triggers a drop for the streamer that uses this command  |  OP |
+| sd.admin.give  | /drops test  | Manually triggers a drop for the streamer that uses this command  |  OP |
 | sd.admin.dropsadd  | /sd dropsadd <command>  | Adds a new drop to the GeneralDrops list by command  | OP  |
 | sd.admin.streamer.list  | /sd streamer list  | Shows all streamers where drops can be collected (also offline streamers)  | OP  |
 | sd.admin.streamer.add  | /sd streamer add <twitch channel>  | Adds a new streamer to the AllowedStreamers  | OP  |
