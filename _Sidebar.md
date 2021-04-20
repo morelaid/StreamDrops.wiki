@@ -1,6 +1,6 @@
-## Support
-[Discord](https://github.com/morelaid/StreamDrops/wiki#discord)  
-[Spigot](https://github.com/morelaid/StreamDrops/wiki/#spigot)  
+## General
+[Information](https://github.com/morelaid/StreamDrops/wiki#what-is-streamingdrops)  
+[Support](https://github.com/morelaid/StreamDrops/wiki#discord)  
 ## Setup  
 [Install](https://github.com/morelaid/StreamDrops/wiki/Setup)  
 [Settings](https://github.com/morelaid/StreamDrops/wiki/Setup#overview-of-the-settings)  
