@@ -22,7 +22,7 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 |---|---|
 | %player%  | Shows the name of the Minecraft player | 
 | %streamer%  | Shows the name of the streamer | 
-| %minutes%  | Shows the value in how many minutes the next automatic drop is triggered (Example: 56). The value is always in minutes | 
+| %minutes%  | Shows the value in how many minutes the next automatic drop is triggered (Example: **56**). The value is always in **minutes** | 
 | %dropsamount%  | Indicates how many drops a player has already received. Here only the number itself is returned | 
 | %twitchtitle%  | Shows the Twitch title of a streamer. This is only used in the Discord notification area | 
 | %twitchgame%  | Shows the game that the streamer is currently playing. This is only evaluated in the context of Discord notification | 
