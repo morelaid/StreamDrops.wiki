@@ -39,6 +39,10 @@ This can be set up by writing `[*command*]` at the beginning of the message.
 `[*command*] bungeecordBroadcast I am a message over the network`
   
   
+  
+**Hint:**  
+_Replace the "/bungeecordBroadcast" command with a real command!_
+  
 ***  
   
   
