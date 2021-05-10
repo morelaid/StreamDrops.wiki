@@ -24,6 +24,7 @@ Whenever the streamer has this tag in the title, he counts as a player on the se
 
 If the streamer does not want to distribute drops for Minecraft, he can simply remove the tag in the title.
   
+![#StreamingDrops example](https://cdn.discordapp.com/attachments/691311505655988244/841423205200953404/unknown.png)
 
 ***
 
