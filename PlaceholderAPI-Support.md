@@ -13,4 +13,16 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %streamingdrops_streamerlivetag%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered.  |
 | %streamingdrops_generaldropsamount%  |  Shows the number of possible drops in the "GeneralDrops" list |
 | %streamingdrops_senddrops%  | Shows the number of all drops already distributed to players (total)  |
-
+  
+  
+***  
+  
+## Internal Placeholders
+|Placeholder (internal)   |  Description |
+|---|---|
+| %player%  | Returns the name of the Minecraft player | 
+| %streamer%  | Returns the name of the streamer | 
+| %minutes%  | Specifies the number in how many minutes the next drop will be drawn. Here, only the number and not the unit is specified| 
+| %dropsamount%  | Indicates how many drops a player has already received. Here only the number itself is returned | 
+| %twitchtitle%  | Outputs the Twitch title of a streamer. This is only used in the Discord notification area | 
+| %twitchgame%  | Returns the game that the streamer is currently playing. This is only evaluated in the context of Discord notification | 
