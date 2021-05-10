@@ -6,7 +6,7 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 ## PlaceholderAPI
 |Placeholder from PAPI   |  Description |
 |---|---|
-| %streamingdrops_nextdroptime%  | Shows the value in how many minutes the next automatic drop is triggered (Example: **56**). The value is always in **minutes**.| 
+| %streamingdrops_nextdroptime%  | Shows the value in how many minutes the next automatic drop is triggered (Example: **56**). The value is always in **minutes** | 
 | %streamingdrops_twitch%  | Shows the connected Twitch Channel to which the player is connected.  |
 | %streamingdrops_dropsamount%  | Shows how many different drops this player has already received from all supported streamers.  |
 | %streamingdrops_topdropsprefix%  | Shows a prefix for the player with the most received drops. The prefix label can be changed in the settings.yml file.  |
@@ -20,9 +20,9 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 ## Internal Placeholders
 |Placeholder (internal)   |  Description |
 |---|---|
-| %player%  | Returns the name of the Minecraft player | 
-| %streamer%  | Returns the name of the streamer | 
-| %minutes%  | Specifies the number in how many minutes the next drop will be drawn. Here, only the number and not the unit is specified| 
+| %player%  | Shows the name of the Minecraft player | 
+| %streamer%  | Shows the name of the streamer | 
+| %minutes%  | Shows the value in how many minutes the next automatic drop is triggered (Example: 56). The value is always in minutes | 
 | %dropsamount%  | Indicates how many drops a player has already received. Here only the number itself is returned | 
-| %twitchtitle%  | Outputs the Twitch title of a streamer. This is only used in the Discord notification area | 
-| %twitchgame%  | Returns the game that the streamer is currently playing. This is only evaluated in the context of Discord notification | 
+| %twitchtitle%  | Shows the Twitch title of a streamer. This is only used in the Discord notification area | 
+| %twitchgame%  | Shows the game that the streamer is currently playing. This is only evaluated in the context of Discord notification | 
