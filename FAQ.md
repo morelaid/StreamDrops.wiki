@@ -28,7 +28,7 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 > - **Trovo - No complete API available**
 > - **DLive - Not a complete viewer list**
 >  
-> _Status from Q1/2021_
+> _Status from Q2/2021_
   
   
 ***
@@ -41,7 +41,7 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 ***
   
 ### Can I customize the Discord Bot name or avatar image?
-> A change of the Discord Bot name is currently not planned. But this could change in future versions.
+> A change of the Discord Bot name is possible in version 7.2 and higher.
 >  
 > There will be no change of the profile picture (avatar).
 
