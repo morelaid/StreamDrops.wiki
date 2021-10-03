@@ -12,19 +12,19 @@ Roughly speaking, the permissions have already been set by the plugin by default
 |---|---|---|:---:|
 | sd.admin.sd  | all commands  | All commands of StreamingDrops can be used  | OP  |
 | sd.admin.reload  | /sd reload [force]  | Reload the configuration files  | OP  |
-| sd.admin.sdpublic  | /sdpublic <message>  | Send a broadcast message without prefix  | OP  |
+| sd.admin.sdpublic  | /sdpublic [message]  | Send a broadcast message without prefix  | OP  |
 | sd.admin.sdprivate  | /sdprivate [player] <message>  | Send a private message without prefix  | OP  |
 | sd.admin.help  | /sd help  | Shows the help menu to see all commands with a short explanation  | OP  |
 | sd.admin.report  | /sd report  | Create a ".zip-file" with all important file for the support in your "StreamingDrops" folder  | OP  |
 | sd.admin.info  | /sd info  | Shows some information and stats of the plugin  |  OP |
 | sd.admin.give  | /drops test  | Manually triggers a drop for the streamer that uses this command  |  OP |
-| sd.admin.dropsadd  | /sd dropsadd <command>  | Adds a new drop to the GeneralDrops list by command  | OP  |
+| sd.admin.dropsadd  | /sd dropsadd [command]  | Adds a new drop to the GeneralDrops list by command  | OP  |
 | sd.admin.streamer.list  | /sd streamer list  | Shows all streamers where drops can be collected (also offline streamers)  | OP  |
-| sd.admin.streamer.add  | /sd streamer add <twitch channel>  | Adds a new streamer to the AllowedStreamers  | OP  |
+| sd.admin.streamer.add  | /sd streamer add [twitch channel]  | Adds a new streamer to the AllowedStreamers  | OP  |
 | sd.admin.streamer.remove  | /sd streamer remove <twitch channel>  | Removes a streamer of the list AllowedStreamers | OP  |
-| sd.admin.twitch.show  | /sd twitch <player>  | Returns the connected Twitch account of another Minecraft player  | OP  |
-| sd.admin.twitch.set  | /sd twitch <player> <new twitch channel>  | Set the link between a Minecraft player and a Twitch account  | OP  |
-| sd.admin.currenttimer  | /drops <time(r)> | Shows the remaining time until the next automatic drop  | OP  |
+| sd.admin.twitch.show  | /sd twitch [player]  | Returns the connected Twitch account of another Minecraft player  | OP  |
+| sd.admin.twitch.set  | /sd twitch [player] [new twitch channel]  | Set the link between a Minecraft player and a Twitch account  | OP  |
+| sd.admin.currenttimer  | /drops [time(r)] | Shows the remaining time until the next automatic drop  | OP  |
 | sd.admin.showviewers  | /sd viewers [twitch channel]  | Shows a list of all viewers, they can get the next drop  |  OP |
 | sd.admin.checkupdate  | /sd update  | Checks if there is a new update for StreamingDrops and if so, a download link is displayed  |  OP |
 | sd.user.twitch  | /twitch [twich channel]  | This allows the player to view and change his own link to his Twitch Channel  | ALL  |
