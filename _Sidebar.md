@@ -11,6 +11,8 @@
 [Discord Integration](https://github.com/morelaid/StreamDrops/wiki/Discord-Intregration)  
 [BungeeCord](https://github.com/morelaid/StreamDrops/wiki/BungeeCord#is-streamingdrops-optimized-for-bungeecord)  
 [DropChance](https://github.com/morelaid/StreamDrops/wiki/StreamingDrops---DropChance)
+## Twitch Integration  
+[ChatBot](https://github.com/morelaid/StreamDrops/wiki/ChatBot.yml#overview-of-the-chatbot)  
 ## Information  
 [Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
 [FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)  
