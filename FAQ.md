@@ -28,7 +28,7 @@ In a FAQ, the frequently asked questions are included and provided with a short 
 > - **Trovo - No complete API available**
 > - **DLive - Not a complete viewer list**
 >  
-> _Status from Q2/2021_
+> _Status from Q4/2021_
   
   
 ***
