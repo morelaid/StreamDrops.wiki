@@ -33,13 +33,6 @@ In a FAQ, the frequently asked questions are included and provided with a short 
   
 ***
   
-  
-### Can the global streamer tag be customized?
-> At the current state, the global streamer tag ("#StreamingDrops") is a fixed tag and thus cannot be customized. However, this is only necessary if the streamer does not play on the server and still wants to distribute drops to his viewers.
-  
-  
-***
-  
 ### Can I customize the Discord Bot Name or avatar image?
 > A change of the Discord Bot name is possible in version 7.2 and higher.
 >  
