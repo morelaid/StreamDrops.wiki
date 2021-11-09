@@ -18,6 +18,11 @@ _Hint:_
 `When using Matrix Anti-Cheat, StreamingDrops may not work cleanly with the "UseSimpleConnection=true" setup. Thus, using Forge Server + Matrix Anti-Cheat may not be possible.`
   
   
+# Requirements  
+1. From version 8.0 Java 11 is required for StreamingDrops. If a server with an older version is used, please use StreamingDrops v.7.2 (at least Java 8).
+2. To be able to connect to the Twitch servers, an open HTTPS port is important. This is possible for 99.9% of game hosts, so there have been no problems in the past. When using a root server, this can be relevant.
+3. If the Twitch channel points (Twitch Rewwards) are to be used, an affiliate or partner status with Twitch is required for this feature. This has nothing to do with StreamingDrops, but is a requirement of Twitch (Amazon).
+
 ***
 
 
