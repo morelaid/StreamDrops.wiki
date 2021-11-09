@@ -2,6 +2,17 @@
   
 The file "chatbot.yml" contains functions for the Twitch chat commands, so that all necessary setups can be performed here. The following explains the configuration file with examples and how it works.
   
+## Requirements
+Damit der Twitch Bot Nachrichten in deinen Twitch Chat schreibt, musst du einmalig einen Key zur Aktivierung angeben. Dies kannst du mit folgenden Schritten machen:  
+1. Follow the first steps to add a new streamer and test StreamingDrops. You can find more information [here](https://github.com/morelaid/StreamDrops/wiki/Setup#how-to-set-up-streamingdrops)
+2. Go to the Minecraft server as a streamer and enter the command "**/sdsettings**".
+3. Now go to your Twitch chat as a broadcaster and enter the key that is shown to you in Minecraft. The key always starts with a question mark and is followed by a combination of numbers. This differs depending on the streamer.  
+**Note:** You can show this key publicly, because only you can do something with the key. No other streamer or viewer can use it.
+4. If the bot replies to you with the same message, the Twitch messages have been activated.
+In the other case, please check if you wrote the code correctly.
+  
+![StreamingDrops - /sdsettings](https://cdn.discordapp.com/attachments/691311505655988244/907729382506889266/sdsettings.gif)
+  
   
 ### How to add or change Twitch Chat commands
   
