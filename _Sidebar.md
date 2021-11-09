@@ -13,6 +13,7 @@
 [DropChance](https://github.com/morelaid/StreamDrops/wiki/StreamingDrops---DropChance)
 ## Twitch Integration  
 [ChatBot](https://github.com/morelaid/StreamDrops/wiki/ChatBot.yml#overview-of-the-chatbot)  
+[Twitch Rewards](https://github.com/morelaid/StreamDrops/wiki/Twitch-Rewards#what-are-twitch-rewards)  
 ## Information  
 [Offline Drops](https://github.com/morelaid/StreamDrops/wiki/Offline-Drops#offline-drops)  
 [FAQ](https://github.com/morelaid/StreamDrops/wiki/FAQ#faq)  
