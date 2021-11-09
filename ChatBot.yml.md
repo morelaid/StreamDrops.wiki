@@ -14,7 +14,7 @@ In the other case, please check if you wrote the code correctly.
 ![StreamingDrops - /sdsettings](https://cdn.discordapp.com/attachments/691311505655988244/907729382506889266/sdsettings.gif)
   
   
-### How to add or change Twitch Chat commands
+## How to add or change Twitch Chat commands
   
 **Description**
 The value "drops" specifies the term which should be recognized for the recognition of the command after an "exclamation mark" (!). This means that with "!drops" the command will be recognized in Twitch Chat. If the command should be called "!test", this value should be set to "test".
