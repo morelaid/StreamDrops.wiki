@@ -28,4 +28,4 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %twitchtitle%  | Shows the Twitch title of a streamer. This is only used in the Discord notification area | 
 | %twitchgame%  | Shows the game that the streamer is currently playing. This is only evaluated in the context of Discord notification | 
 | %twitchuser% | Shows the twitch name of the player, who executed the action |
-| %streamer_player% | Shows the namw if the minecraft player (Streamer minecraft name) |
+| %streamer_player% | Shows the name of the minecraft player (streamer) |
