@@ -31,4 +31,6 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | sd.user.drops.info  | /drops info  | Shows how many drops the player has already received |  ALL |
 | sd.user.online  | /online  | Shows on which streamers drops can currently be collected  |  ALL |
 | sd.streamer.sdsettings | /sdsettings | Shows a menu for entering streamer specific settings. | OP |
+| sd.admin.sdtitle | /sdtitle [player] [message] | Shows a title message for the player | OP |
+| sd.admin.sdaction | /sdaction [player] [message] | Shows a message in the players action bar | OP |
 
