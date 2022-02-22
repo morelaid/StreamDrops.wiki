@@ -11,7 +11,7 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | Permission  | Command  | Description | Default Permission  |
 |---|---|---|:---:|
 | sd.admin.sd  | all commands  | All commands of StreamingDrops can be used  | OP  |
-| sd.admin.reload  | /sd reload [force]  | Reload the configuration files  | OP  |
+| sd.admin.reload  | /sd reload (force)  | Reload the configuration files. Use force, when you changed the interval!  | OP  |
 | sd.admin.sdpublic  | /sdpublic [message]  | Send a broadcast message without prefix  | OP  |
 | sd.admin.sdprivate  | /sdprivate [player] <message>  | Send a private message without prefix  | OP  |
 | sd.admin.help  | /sd help  | Shows the help menu to see all commands with a short explanation  | OP  |
