@@ -34,3 +34,5 @@ Roughly speaking, the permissions have already been set by the plugin by default
 | sd.admin.sdtitle | /sdtitle [player] [message] | Shows a title message for the player | OP |
 | sd.admin.sdaction | /sdaction [player] [message] | Shows a message in the players action bar | OP |
 | sd.admin.randomdrop | /randomdrop [streamer] [twitch name] | Gives the Twitch viewer a random drop. If you want multiple Twitch viewers to receive a drop, you can use a simicolon after the Twitch name and specify the next name (/randomdrop TwitchStreamerName morelaid;whitys_welt;eisenfaustx) | OP |
+| sd.admin.multirandomdrop | /multirandomdrop [streamer] [amount] | Gives random drops to X many viewers. The number of spectators who receive a drop is specified via the parameter | OP |
+
