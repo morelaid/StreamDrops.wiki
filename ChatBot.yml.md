@@ -14,6 +14,10 @@ In the other case, please check if you wrote the code correctly.
 ![StreamingDrops - /sdsettings](https://cdn.discordapp.com/attachments/691311505655988244/907729382506889266/sdsettings.gif)
   
   
+![StreamingDrops - Twitch message](https://cdn.discordapp.com/attachments/691311505655988244/952537251924033536/SteramingDrops_twitch_notifiction.gif)
+  
+  
+  
 ## How to add or change Twitch Chat commands
   
 **Description**
