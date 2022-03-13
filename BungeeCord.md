@@ -21,7 +21,6 @@ This can be set up by writing `[*command*]` at the beginning of the message.
 **Hint:**  
 _Replace the "/bungeecordBroadcast" command with a real command!_
   
-***  
   
   
 ***  
