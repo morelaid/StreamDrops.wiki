@@ -3,7 +3,27 @@ StreamingDrops was programmed for SpigotMC, PaperMC and several other forks. So 
 Nevertheless StreamingDrops can be used on BungeeCord networks. Which possibilities exist is explained in the following.  
   
   
+***
 
+## Announcement message as a command when a streamer goes live (Minecraft Chat)
+In order to write an announcement message on all servers of a BungeeCord server when a streamer goes live, the function that a command can be specified in the file "Messages.yml" has been implemented.
+
+This can be set up by writing `[*command*]` at the beginning of the message.
+
+**Command:**
+`/bungeecordBroadcast I am a message over the network`
+
+**Setup:**
+`[*command*] bungeecordBroadcast I am a message over the network`
+  
+  
+  
+**Hint:**  
+_Replace the "/bungeecordBroadcast" command with a real command!_
+  
+***  
+  
+  
 ***  
 ## GlobalStreamerTag  
 ***  
@@ -25,25 +45,5 @@ Whenever the streamer has this tag in the title, he counts as a player on the se
 If the streamer does not want to distribute drops for Minecraft, he can simply remove the tag in the title.
   
 ![#StreamingDrops example](https://cdn.discordapp.com/attachments/691311505655988244/841423205200953404/unknown.png)
-
-***
-
-## Announcement message as a command when a streamer goes live (Minecraft Chat)
-In order to write an announcement message on all servers of a BungeeCord server when a streamer goes live, the function that a command can be specified in the file "Messages.yml" has been implemented.
-
-This can be set up by writing `[*command*]` at the beginning of the message.
-
-**Command:**
-`/bungeecordBroadcast I am a message over the network`
-
-**Setup:**
-`[*command*] bungeecordBroadcast I am a message over the network`
-  
-  
-  
-**Hint:**  
-_Replace the "/bungeecordBroadcast" command with a real command!_
-  
-***  
   
   
