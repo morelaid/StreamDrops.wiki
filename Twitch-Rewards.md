@@ -16,4 +16,4 @@ Change "your_twitch_reward_title" to the name of your Twitch button. It is impor
 **Note:** The commands will be executed as "Console". Thus, the player does not need any permissions to execute this command.
   
   
-![Twitch Rewards - Example](https://cdn.discordapp.com/attachments/691311505655988244/946082832713916487/unknown.png)
+![Twitch Rewards - Example](https://cdn.discordapp.com/attachments/691311505655988244/972777345339494400/unknown.png)
