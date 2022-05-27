@@ -6,7 +6,7 @@
 [Settings](https://github.com/morelaid/StreamDrops/wiki/Setup#overview-of-the-settings)  
 [Permissions / Commands](https://github.com/morelaid/StreamDrops/wiki/Permission-&-Commands#permission--commands)  
 [Placeholders](https://github.com/morelaid/StreamDrops/wiki/PlaceholderAPI-Support#placeholderapi)  
-[Languages](https://github.com/morelaid/StreamDrops/wiki/Language#information)  
+[Messages](https://github.com/morelaid/StreamDrops/wiki/Language#information)  
 [Markdown](https://github.com/morelaid/StreamDrops/wiki/Markdown)  
 [Discord Integration](https://github.com/morelaid/StreamDrops/wiki/Discord-Intregration)  
 [BungeeCord](https://github.com/morelaid/StreamDrops/wiki/BungeeCord#is-streamingdrops-optimized-for-bungeecord)  
