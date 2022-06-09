@@ -33,9 +33,9 @@ The value "drops" specifies the term which should be recognized for the recognit
   
   
 ## How to send mod announcement messages
-Use "[*announcement*]" at the beginning of your message, to send a mod announcement message instead of a normal one
+Use `[*announcement*]` at the beginning of your message, to send a mod announcement message instead of a normal one
 
-Example:
-![announcement configuration](https://cdn.discordapp.com/attachments/691311505655988244/984498720945078332/unknown.png)
+Example:  
   
+![announcement configuration](https://cdn.discordapp.com/attachments/691311505655988244/984498720945078332/unknown.png)
 ![accouncement example message](https://cdn.discordapp.com/attachments/691311505655988244/984499087585996800/unknown.png)
