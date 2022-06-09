@@ -18,7 +18,7 @@ In the other case, please check if you wrote the code correctly.
   
   
   
-## How to add or change Twitch Chat commands
+## How to add or change twitch chat commands
   
 **Description**
 The value "drops" specifies the term which should be recognized for the recognition of the command after an "exclamation mark" (!). This means that with "!drops" the command will be recognized in Twitch Chat. If the command should be called "!test", this value should be set to "test".
@@ -29,3 +29,13 @@ The value "drops" specifies the term which should be recognized for the recognit
  * Line 12: **!test**
   
 ![](https://cdn.discordapp.com/attachments/691311505655988244/899037825142501376/unknown.png)
+  
+  
+  
+## How to send mod announcement messages
+Use "[*announcement*]" at the beginning of your message, to send a mod announcement message instead of a normal one
+
+Example:
+![announcement configuration](https://cdn.discordapp.com/attachments/691311505655988244/984498720945078332/unknown.png)
+  
+![accouncement example message](https://cdn.discordapp.com/attachments/691311505655988244/984499087585996800/unknown.png)
