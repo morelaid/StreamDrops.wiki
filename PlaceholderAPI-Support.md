@@ -14,6 +14,8 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %streamingdrops_streamerlivetag_[twitch channel name]%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered. If the streamer is offflie, the "OfflineTag" will be shown.  Example: **%streamingdrops_streamerlivetag_morelaid%** for the Streamer "**Morelaid**"|
 | %streamingdrops_generaldropsamount%  |  Shows the number of possible drops in the "GeneralDrops" list |
 | %streamingdrops_senddrops%  | Shows the number of all drops already distributed to players (total)  |
+| %streamingdrops_streamerstatustag%  | Shows live, offline tag or empty for non streamers  |
+
   
   
 ***  
