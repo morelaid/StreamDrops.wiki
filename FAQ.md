@@ -42,16 +42,8 @@ In a FAQ, the frequently asked questions are included and provided with a short 
   
   
 *** 
-
-### Can I use StreamingDrops with a modpack?
-> Yes, StreamingDrops can be installed on a modded server (forge server with plugins). In order for the server to start and not crash on certain actions, the following setting is important:
-> 
-> In "settings.yml" set the option "UseSimpleConnection" to "true". This will fix the typical problems on a Forge server.
-If necessary, this setting can cause problems with "Matrix Anti-Cheat".
   
   
-***
-
 ### Can I use StreamingDrops on a bungeecord network?
 > There is currently no extra version for Bungeecord, but StreamingDrops has several features built in to accommodate the use of StreamingDrops on a Bungeecord network.
 One of these functions is the option "GlobalStreamerTag" in the file "settings.yml".
