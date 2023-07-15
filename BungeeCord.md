@@ -36,13 +36,13 @@ Unfortunately, this is not the case with a BungeeCord network, which is made up 
 To actively use GlobalStreamerTag, two facilities are important:
 
 1. In the settings, "UseGlobalStreamerTag" must be set to "**true**" for the corresponding streamer.
-2. The streamer must enter a tag in its title. The tag for this is "**#StreamingDrops**".
+2. The streamer must enter a tag in its tags. The tag for this is "**StreamingDrops**".
 
-With the tag set, it can be specified anywhere in the title. In addition, the upper and lower case must be disregarded.
-Whenever the streamer has this tag in the title, he counts as a player on the server, even if he is not on the server at the moment. The streamer must be live, of course. The game the streamer is playing is not checked. Thus, it would also be possible to enable Minecraft drops through this function if only "just chatting" is being done or a completely different game is being played.
+With the tag set, it can be specified anywhere in the list. In addition, the upper and lower case must be disregarded.
+Whenever the streamer has this tag in the tag list, he counts as a player on the server, even if he is not on the server at the moment. The streamer must be live, of course. The game the streamer is playing is not checked. Thus, it would also be possible to enable Minecraft drops through this function if only "just chatting" is being done or a completely different game is being played.
 
-If the streamer does not want to distribute drops for Minecraft, he can simply remove the tag in the title.
+If the streamer does not want to distribute drops for Minecraft, he can simply remove the tag from the list.
   
-![#StreamingDrops example](https://cdn.discordapp.com/attachments/691311505655988244/841423205200953404/unknown.png)
+![#StreamingDrops example](https://cdn.discordapp.com/attachments/691311505655988244/1129652259693805678/image.png)
   
   
