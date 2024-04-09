@@ -58,7 +58,7 @@ One of these functions is the option "GlobalStreamerTag" in the file "settings.y
 > I would like to say at this point that I am very grateful for this question, because it is simply not self-evident and shows conviction.  Comments like "Your plugins could also be premium plugins" or "I would even pay for the plugin", as well as "I like your work and I want to support it".  These and similar messages, whether public or private, not only give me pleasure but also honor me.
 > 
 > 
-> [Super secret link](https://www.tipeeestream.com/morelaid/donation)
+>
   
   
 ***
