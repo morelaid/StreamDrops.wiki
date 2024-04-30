@@ -43,6 +43,3 @@ Whenever the streamer has this tag in the tag list, he counts as a player on the
 
 If the streamer does not want to distribute drops for Minecraft, he can simply remove the tag from the list.
   
-![#StreamingDrops example](https://cdn.discordapp.com/attachments/691311505655988244/1129652259693805678/image.png)
-  
-  
