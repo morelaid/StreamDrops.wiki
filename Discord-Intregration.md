@@ -4,7 +4,6 @@ The Discord integration creates the possibility to not only send a Brodcast mess
 
 This plugin does not replace bots that enable general live notifications, but only announces live streamers that are linked to StreamingDrops on your server (listed under "AllowedStreamers").
 
-![Discord Integration Example](https://cdn.discordapp.com/attachments/691311505655988244/817843858502975529/unknown.png)
 
 ***
 
@@ -17,7 +16,6 @@ This plugin does not replace bots that enable general live notifications, but on
 6. Set the value "**SendLiveMessage**" to "**true**" in "settings.yml"
 7. Use "**/sd reload**" or restart your server
 
-![Discord WebHook](https://cdn.discordapp.com/attachments/691311505655988244/817845532583133234/unknown.png)
 
 
 ***
@@ -29,6 +27,3 @@ All marked messages can be customized in the "messages.yml" file:
 2. Discord.Description
 3. Disocrd.AdditionalText
 
-![Discord Message](https://cdn.discordapp.com/attachments/691311505655988244/817846146662662154/unknown.png)
-
-![Discord Messages](https://cdn.discordapp.com/attachments/691311505655988244/817847523490136134/unknown.png)
