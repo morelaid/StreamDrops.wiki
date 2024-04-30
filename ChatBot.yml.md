@@ -10,22 +10,6 @@ Damit der Twitch Bot Nachrichten in deinen Twitch Chat schreibt, musst du einmal
 **Note:** You can show this key publicly, because only you can do something with the key. No other streamer or viewer can use it.
 4. If the bot replies to you with the same message, the Twitch messages have been activated.
 In the other case, please check if you wrote the code correctly.
-  
-![StreamingDrops - /sdsettings](https://cdn.discordapp.com/attachments/691311505655988244/907729382506889266/sdsettings.gif)
-  
-  
-![StreamingDrops - Twitch message](https://cdn.discordapp.com/attachments/691311505655988244/952537251924033536/SteramingDrops_twitch_notifiction.gif)
+ 
   
   
-  
-## How to add or change twitch chat commands
-  
-**Description**
-The value "drops" specifies the term which should be recognized for the recognition of the command after an "exclamation mark" (!). This means that with "!drops" the command will be recognized in Twitch Chat. If the command should be called "!test", this value should be set to "test".
-  
-**Example**
-  
- * Line 2: **!drops**
- * Line 12: **!test**
-  
-![](https://cdn.discordapp.com/attachments/691311505655988244/899037825142501376/unknown.png)
