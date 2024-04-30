@@ -15,5 +15,3 @@ Change "your_twitch_reward_title" to the name of your Twitch button. It is impor
 4. Add your Minecraft command to be executed when a player uses your Twitch button. You can specify multiple commands here.
 **Note:** The commands will be executed as "Console". Thus, the player does not need any permissions to execute this command.
   
-  
-![Twitch Rewards - Example](https://cdn.discordapp.com/attachments/691311505655988244/972777345339494400/unknown.png)
